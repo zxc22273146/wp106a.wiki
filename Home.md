@@ -6,11 +6,14 @@
 * [超連結測試](https://github.com/nodejs-tw/nodejs-wiki-book/blob/master/zh-tw/node_npm.rst)
 * process.versions.node(顯示node版本資訊)
 
+# Destructing Assignment
+
 ```
 const electron = require('electron')
 const app = electron.app
 const BrowserWindows = electron.BrowserWindow
 ```
+為 ES6 新增的語法，可看MDN上的介紹 新版寫法：
 
 ```
 const {app, BrowserWindows} = require('electron')
