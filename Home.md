@@ -8,7 +8,9 @@
 
 `
 const electron = require('electron')
+
 const app = electron.app
+
 const BrowserWindows = electron.BrowserWindow
 `
 
