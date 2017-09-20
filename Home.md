@@ -18,3 +18,26 @@ const BrowserWindows = electron.BrowserWindow
 ```
 const {app, BrowserWindows} = require('electron')
 ```
+```
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>視窗程式設計介紹</title>
+  </head>
+  <body>
+    <h1>視窗程式設計介紹</h1>
+    這堂課是由陳鍾誠老師所開，使用electron語法來寫出視窗。<br>
+    
+    <p>在上課前你應該......<br>
+    先安裝好 electron.js 的執行環境。<br>
+    先安裝 node.js -- https://nodejs.org/en/<br>
+    npm install electron --save-dev --save-exact<br>
+    想要執行哪個專案，就打下列指令<br>
+    指令： electron 《專案路徑》<br>
+    範例： electron 01-hello/a<br>
+    接著請點選該專案路徑，然後閱讀程式碼。<br>
+    範例： 01-hello/a</p>
+  </body>
+</html>
+```
