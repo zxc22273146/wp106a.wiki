@@ -7,13 +7,11 @@
 * process.versions.node(顯示node版本資訊)
 
 `
-const electron = require('electron')
-
-const app = electron.app
-
-const BrowserWindows = electron.BrowserWindow
+  const electron = require('electron')
+  const app = electron.app
+  const BrowserWindows = electron.BrowserWindow
 `
 
 `
-const {app, BrowserWindows} = require('electron')
+  const {app, BrowserWindows} = require('electron')
 `
