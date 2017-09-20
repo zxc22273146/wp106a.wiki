@@ -10,4 +10,4 @@
  const app = electron.app
  const BrowserWindows = electron.BrowserWindow`
 
-` const {app, BrowserWindows} = require('electron')`
+`const {app, BrowserWindows} = require('electron')`
