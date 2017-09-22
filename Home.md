@@ -18,6 +18,9 @@ const BrowserWindows = electron.BrowserWindow
 ```
 const {app, BrowserWindows} = require('electron')
 ```
+* 打開到有index的資料夾，然後輸入electron .
+* electron將會開一個新視窗
+
 ```
 <!DOCTYPE html>
 <html>
